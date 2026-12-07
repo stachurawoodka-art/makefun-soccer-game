@@ -1,0 +1,24 @@
+/* DERBY DAWN — page chrome around the game canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #070a18; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, sans-serif;
+}
+#stage { width: 1280px; max-width: 100vw; }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #0b1026;
+  border-radius: 6px;
+}
+#caption {
+  margin: 10px 4px 0;
+  color: #94a3b8;
+  font-size: 13px;
+  text-align: center;
+}
